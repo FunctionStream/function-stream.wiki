@@ -1,0 +1,15 @@
+## Function Stream V0.3.0 Roadmap
+
+- Function Runtime abstraction: Support multiple function runtime
+- GRPC External Function runtime: Support running function through GRPC protocol
+- **FS+Contube**: Integrate with Contube
+    - Tube protocol: Support transferring data between FS and Contube through Tube protocol
+    - ConTube-Go: Golang implementation of ConTube
+    - ConTube Adapter
+- Stateful computing
+    - State store API
+    - Memory state store
+    - State store REST service
+- Testing
+    - More unit tests
+    - More tests for more language wasm
