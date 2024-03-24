@@ -1,3 +1,11 @@
+## Function Stream V0.4.0 Roadmap
+
+- Improve configuration
+- FunctionStream K8S Operator
+- Oxia state store
+- Tensorflow integration
+- StreamPipes Wrapper
+
 ## Function Stream V0.3.0 Roadmap
 
 - Function Runtime abstraction: Support multiple function runtime
