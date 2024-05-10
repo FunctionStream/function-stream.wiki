@@ -1,10 +1,15 @@
+## Function Stream V0.5.0 Roadmap
+
+- Improve contube
+- Data schema support
+- Simple transaction support
+- [Optional] StreamPipes Wrapper
+
 ## Function Stream V0.4.0 Roadmap
 
 - Improve configuration
 - FunctionStream K8S Operator
-- Oxia state store
-- Tensorflow integration
-- StreamPipes Wrapper
+- Pluggable state store
 
 ## Function Stream V0.3.0 Roadmap
 
